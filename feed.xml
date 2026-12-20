@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:ns0="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ns1="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Daily Rambam — 3 Chapters a Day | Rabbi Chaim Baruch Alevsky</title>
+    <link>https://tag613.org/rambam</link>
+    <description>The daily Rambam (Mishneh Torah), three chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky. A private feed for personal listening. Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/rambam).</description>
+    <language>he</language>
+    <copyright>Recordings © TAG613 / Tools for Torah</copyright>
+    <ns0:author>Rabbi Chaim Baruch Alevsky</ns0:author>
+    <ns0:summary>Daily Rambam — 3 chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky. Private feed.</ns0:summary>
+    <ns0:explicit>false</ns0:explicit>
+    <ns0:type>episodic</ns0:type>
+    <ns0:category text="Religion &amp; Spirituality">
+      <ns0:category text="Judaism" />
+    </ns0:category>
+    <ns1:link href="https://detroitrabbi.github.io/rambam-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dec 20, 2026 · Hilchot Sanhedrin 25</title>
+      <description>Daily Rambam — Hilchot Sanhedrin 25 (Sefer Shoftim), read aloud in Hebrew by Rabbi Chaim Baruch Alevsky. הלכות סנהדרין פרק 25.</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-01-25-Shoftim-Sanhedrin-25.mp3?ver=1796096482687</guid>
+      <enclosure url="https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-01-25-Shoftim-Sanhedrin-25.mp3?ver=1796096482687" length="0" type="audio/mpeg" />
+      <ns0:explicit>false</ns0:explicit>
+    </item>
+    <item>
+      <title>Dec 20, 2026 · Hilchot Sanhedrin 26</title>
+      <description>Daily Rambam — Hilchot Sanhedrin 26 (Sefer Shoftim), read aloud in Hebrew by Rabbi Chaim Baruch Alevsky. הלכות סנהדרין פרק 26.</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-01-26-Shoftim-Sanhedrin-26.mp3?ver=1796096482687</guid>
+      <enclosure url="https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-01-26-Shoftim-Sanhedrin-26.mp3?ver=1796096482687" length="0" type="audio/mpeg" />
+      <ns0:explicit>false</ns0:explicit>
+    </item>
+    <item>
+      <title>Dec 20, 2026 · Hilchot Eidus 1</title>
+      <description>Daily Rambam — Hilchot Eidus 1 (Sefer Shoftim), read aloud in Hebrew by Rabbi Chaim Baruch Alevsky. הלכות עדות פרק 1.</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-02-01-Shoftim-Eidus-01.mp3?ver=1796096482750</guid>
+      <enclosure url="https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-02-01-Shoftim-Eidus-01.mp3?ver=1796096482750" length="0" type="audio/mpeg" />
+      <ns0:explicit>false</ns0:explicit>
+    </item>
+  </channel>
+</rss>
