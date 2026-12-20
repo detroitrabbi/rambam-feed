@@ -1,0 +1,36 @@
+{
+  "episodes": [
+    {
+      "date": "2026-12-20",
+      "mode": "chapters",
+      "chapters": [
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Sanhedrin",
+          "set_he": "סנהדרין",
+          "chapter": 25
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Sanhedrin",
+          "set_he": "סנהדרין",
+          "chapter": 26
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Eidus",
+          "set_he": "עדות",
+          "chapter": 1
+        }
+      ],
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-01-25-Shoftim-Sanhedrin-25.mp3?ver=1796096482687",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-01-26-Shoftim-Sanhedrin-26.mp3?ver=1796096482687",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-02-01-Shoftim-Eidus-01.mp3?ver=1796096482750"
+      ]
+    }
+  ]
+}
