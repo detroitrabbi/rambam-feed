@@ -50,5 +50,17 @@ Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/r
       <itunes:duration>951</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Dec 22, 2026 · Eidus 5, Eidus 6, Eidus 7</title>
+      <description>Daily Rambam — 3 chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky.
+Today: Hilchot Eidus 5 (Sefer Shoftim); Hilchot Eidus 6 (Sefer Shoftim); Hilchot Eidus 7 (Sefer Shoftim).
+הלכות עדות פרק 5 · הלכות עדות פרק 6 · הלכות עדות פרק 7
+Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/rambam). Private feed — not for distribution.</description>
+      <pubDate>Tue, 22 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-22.mp3</guid>
+      <enclosure url="https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-22.mp3" length="6493874" type="audio/mpeg" />
+      <itunes:duration>812</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
