@@ -328,7 +328,10 @@ def daily_page_urls(d):
     idx = page_html.find(heading)
     if idx == -1:
         return None
-    segment = page_html[idx: idx + 6000]
+    # The listing is served HTML-escaped (&lt;a href=&quot;https://...mp3&quot;&gt;),
+    # so unescape before matching: otherwise the href regex runs past the
+    # closing quote and returns a mangled URL that 404s (broke Dec 22, 2026).
+    segment = html.unescape(page_html[idx: idx + 6000])
     hrefs = [norm_wsimg(h) for h in WSIMG_HREF_RE.findall(segment)]
     if len(hrefs) >= 3:
         return hrefs[:3]
@@ -338,7 +341,7 @@ def daily_page_urls(d):
 def sefer_page_url(ch):
     """Last resort: scrape the book's sefer page for this chapter's href."""
     try:
-        page_html = http_get(ch["page"]).decode("utf-8", "replace")
+        page_html = html.unescape(http_get(ch["page"]).decode("utf-8", "replace"))
     except Exception as e:
         print(f"  sefer page fetch failed: {e}", file=sys.stderr)
         return None
@@ -351,10 +354,13 @@ def sefer_page_url(ch):
 def resolve_source_urls(d, chapters):
     """Resolve the 3 source MP3 URLs for a date, verifying each one."""
     urls = daily_page_urls(d)
+    if urls and len(urls) >= 3 and all(url_ok(u) for u in urls[:3]):
+        print("  source URLs from tag613.org/rambam daily listing (verified)")
+        return urls[:3]
     if urls:
-        print("  source URLs from tag613.org/rambam daily listing")
-        return urls
-    print("  date not on the daily page; constructing URLs (will verify)")
+        print("  daily-page URLs failed verification; constructing URLs (will verify)")
+    else:
+        print("  date not on the daily page; constructing URLs (will verify)")
     out = []
     for ch in chapters:
         url = construct_url(ch)
@@ -381,7 +387,7 @@ def intro_page_urls():
     Prefer these real hrefs over constructed filenames.
     """
     try:
-        page_html = http_get(MADA_PAGE).decode("utf-8", "replace")
+        page_html = html.unescape(http_get(MADA_PAGE).decode("utf-8", "replace"))
     except Exception as e:
         print(f"  Mada page fetch failed: {e}", file=sys.stderr)
         return None
