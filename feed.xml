@@ -86,5 +86,17 @@ Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/r
       <itunes:duration>939</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Dec 25, 2026 · Eidus 14, Eidus 15, Eidus 16</title>
+      <description>Daily Rambam — 3 chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky.
+Today: Hilchot Eidus 14 (Sefer Shoftim); Hilchot Eidus 15 (Sefer Shoftim); Hilchot Eidus 16 (Sefer Shoftim).
+הלכות עדות פרק 14 · הלכות עדות פרק 15 · הלכות עדות פרק 16
+Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/rambam). Private feed — not for distribution.</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-25.mp3</guid>
+      <enclosure url="https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-25.mp3" length="6981842" type="audio/mpeg" />
+      <itunes:duration>873</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>

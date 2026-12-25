@@ -175,6 +175,42 @@
           "chapter": 13
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "mode": "stitched",
+      "file": "2026-12-25.mp3",
+      "duration": 872.66,
+      "size": 6981842,
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-02-14-Shoftim-Eidus-14.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-02-15-Shoftim-Eidus-15.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-02-16-Shoftim-Eidus-16.mp3"
+      ],
+      "kind": "chapters",
+      "chapters": [
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Eidus",
+          "set_he": "עדות",
+          "chapter": 14
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Eidus",
+          "set_he": "עדות",
+          "chapter": 15
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Eidus",
+          "set_he": "עדות",
+          "chapter": 16
+        }
+      ]
     }
   ]
 }
