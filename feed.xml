@@ -98,5 +98,17 @@ Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/r
       <itunes:duration>873</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Dec 26, 2026 · Eidus 17, Eidus 18, Eidus 19</title>
+      <description>Daily Rambam — 3 chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky.
+Today: Hilchot Eidus 17 (Sefer Shoftim); Hilchot Eidus 18 (Sefer Shoftim); Hilchot Eidus 19 (Sefer Shoftim).
+הלכות עדות פרק 17 · הלכות עדות פרק 18 · הלכות עדות פרק 19
+Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/rambam). Private feed — not for distribution.</description>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-26.mp3</guid>
+      <enclosure url="https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-26.mp3" length="6985812" type="audio/mpeg" />
+      <itunes:duration>873</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
