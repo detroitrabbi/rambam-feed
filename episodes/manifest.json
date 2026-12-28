@@ -283,6 +283,42 @@
           "chapter": 22
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "mode": "stitched",
+      "file": "2026-12-28.mp3",
+      "duration": 1178.36,
+      "size": 9427530,
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-03-01-Shoftim-Mamrim-01.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-03-02-Shoftim-Mamrim-02.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-03-03-Shoftim-Mamrim-03.mp3"
+      ],
+      "kind": "chapters",
+      "chapters": [
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Mamrim",
+          "set_he": "ממרים",
+          "chapter": 1
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Mamrim",
+          "set_he": "ממרים",
+          "chapter": 2
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Mamrim",
+          "set_he": "ממרים",
+          "chapter": 3
+        }
+      ]
     }
   ]
 }
