@@ -134,5 +134,17 @@ Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/r
       <itunes:duration>1178</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Dec 29, 2026 · Mamrim 4, Mamrim 5, Mamrim 6</title>
+      <description>Daily Rambam — 3 chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky.
+Today: Hilchot Mamrim 4 (Sefer Shoftim); Hilchot Mamrim 5 (Sefer Shoftim); Hilchot Mamrim 6 (Sefer Shoftim).
+הלכות ממרים פרק 4 · הלכות ממרים פרק 5 · הלכות ממרים פרק 6
+Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/rambam). Private feed — not for distribution.</description>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-29.mp3</guid>
+      <enclosure url="https://detroitrabbi.github.io/rambam-feed/episodes/2026-12-29.mp3" length="10646926" type="audio/mpeg" />
+      <itunes:duration>1331</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
