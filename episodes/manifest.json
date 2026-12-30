@@ -355,6 +355,42 @@
           "chapter": 6
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "mode": "stitched",
+      "file": "2026-12-30.mp3",
+      "duration": 1328.55,
+      "size": 10628954,
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-03-07-Shoftim-Mamrim-07.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-04-01-Shoftim-Avel-01.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-04-02-Shoftim-Avel-02.mp3"
+      ],
+      "kind": "chapters",
+      "chapters": [
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Mamrim",
+          "set_he": "ממרים",
+          "chapter": 7
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Avel",
+          "set_he": "אבל",
+          "chapter": 1
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Avel",
+          "set_he": "אבל",
+          "chapter": 2
+        }
+      ]
     }
   ]
 }
