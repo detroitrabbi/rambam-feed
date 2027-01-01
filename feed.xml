@@ -170,5 +170,17 @@ Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/r
       <itunes:duration>1397</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Jan 1, 2027 · Avel 6, Avel 7, Avel 8</title>
+      <description>Daily Rambam — 3 chapters a day, read aloud in Hebrew by Rabbi Chaim Baruch Alevsky.
+Today: Hilchot Avel 6 (Sefer Shoftim); Hilchot Avel 7 (Sefer Shoftim); Hilchot Avel 8 (Sefer Shoftim).
+הלכות אבל פרק 6 · הלכות אבל פרק 7 · הלכות אבל פרק 8
+Recordings by Rabbi Chaim Baruch Alevsky, TAG613 / Tools for Torah (tag613.org/rambam). Private feed — not for distribution.</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://detroitrabbi.github.io/rambam-feed/episodes/2027-01-01.mp3</guid>
+      <enclosure url="https://detroitrabbi.github.io/rambam-feed/episodes/2027-01-01.mp3" length="7326449" type="audio/mpeg" />
+      <itunes:duration>916</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
