@@ -463,6 +463,42 @@
           "chapter": 8
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "mode": "stitched",
+      "file": "2027-01-02.mp3",
+      "duration": 1051.45,
+      "size": 8412098,
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-04-09-Shoftim-Avel-09.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-04-10-Shoftim-Avel-10.mp3",
+        "https://img1.wsimg.com/blobby/go/e73533cb-f091-4da3-9076-232cdfc81e70/downloads/Rambam-14-04-11-Shoftim-Avel-11.mp3"
+      ],
+      "kind": "chapters",
+      "chapters": [
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Avel",
+          "set_he": "אבל",
+          "chapter": 9
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Avel",
+          "set_he": "אבל",
+          "chapter": 10
+        },
+        {
+          "book_en": "Shoftim",
+          "book_he": "שופטים",
+          "set_en": "Avel",
+          "set_he": "אבל",
+          "chapter": 11
+        }
+      ]
     }
   ]
 }
